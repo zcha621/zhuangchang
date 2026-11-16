@@ -8,7 +8,7 @@ excerpt: 'An ERP-based exploration of how facial anthropomorphism in virtual age
 **This project investigates how varying degrees of facial anthropomorphism in virtual agents affect users’ brain responses and perceived social presence.**
 
 <figure>
-  <img src="../images/PersonalfiedSpeaker.png" alt="ERP_electrodes" />
+  <img src="/images/PersonalfiedSpeaker.png" alt="ERP_electrodes" />
   <figcaption>Figure 1: Embodied Anthropomorphism of Personal Assistants [1].</figcaption>
 </figure>
 
@@ -22,7 +22,7 @@ To assess users’ neural responses, I used **EEG-based Event-Related Potentials
 
 
 <figure style="width: 50%; margin: auto;">
-    <img src="../images/ERP_Electrodes_location.png" alt="ERP_electrodes" style="max-width: 100%; height: auto;" />
+    <img src="/images/ERP_Electrodes_location.png" alt="ERP_electrodes" style="max-width: 100%; height: auto;" />
     <figcaption>Figure 2: The selected electrodes.</figcaption>
 </figure>
 
@@ -37,15 +37,15 @@ Inspired by the experimental design in [2], where context like chair and face st
 <figure>
   <div style="display: flex; flex-direction: column; gap: 10px;">
     <div>
-      <img src="../images/ERP_01.png" alt="ERP Experiment Setup" style="max-width: 100%; height: auto;" />
+      <img src="/images/ERP_01.png" alt="ERP Experiment Setup" style="max-width: 100%; height: auto;" />
       <figcaption>(a) The system first shows randomized stimuli consists of single virtual head, single eye/mouth, cube, or combination of them. After presenting each stimulus, a cross will be shown at around the nose position.</figcaption>
     </div>
     <div>
-      <img src="../images/ERP_02.png" alt="Stimuli Presentation in VR" style="max-width: 100%; height: auto;" />
+      <img src="/images/ERP_02.png" alt="Stimuli Presentation in VR" style="max-width: 100%; height: auto;" />
       <figcaption>(b) Second, the system shows the stimulus in the order illustrated in this picture.</figcaption>
     </div>
     <div>
-      <img src="../images/ERP_03.png" alt="N170 ERP Results" style="max-width: 100%; height: auto;" />
+      <img src="/images/ERP_03.png" alt="N170 ERP Results" style="max-width: 100%; height: auto;" />
       <figcaption>(c) Finally, the system shows the stimulus in the order shown in this picture.</figcaption>
     </div>
   </div>
@@ -62,15 +62,15 @@ Inspired by the experimental design in [2], where context like chair and face st
 <figure>
   <div style="display: flex; flex-direction: column; gap: 10px;">
     <div>
-      <img src="../images/ERP_res_01.png" alt="res01" style="max-width: 100%; height: auto;" />
+      <img src="/images/ERP_res_01.png" alt="res01" style="max-width: 100%; height: auto;" />
       <figcaption>(a) Chair with abstract eyes and mouth (there is N170).</figcaption>
     </div>
     <div>
-      <img src="../images/ERP_res_02.png" alt="ERPres02" style="max-width: 100%; height: auto;" />
+      <img src="/images/ERP_res_02.png" alt="ERPres02" style="max-width: 100%; height: auto;" />
       <figcaption>(b) Chair with realistic eyes and mouth (N170 is delayed to around 190ms).</figcaption>
     </div>
     <div>
-      <img src="../images/ERP_res_03.png" alt="ERPres03" style="max-width: 100%; height: auto;" />
+      <img src="/images/ERP_res_03.png" alt="ERPres03" style="max-width: 100%; height: auto;" />
       <figcaption>(c) Realistic eyes and mouth (N170 is delayed to around 185ms).</figcaption>
     </div>
   </div>

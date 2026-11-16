@@ -9,13 +9,13 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Zhuang Chang / Personal Website"
+title                    : "Zhuang Chang"
 title_separator          : "-"
 name                     : &name "Zhuang Chang"
-description              : &description "personal description"
+description              : &description "Research in empathic mixed reality agents, physiological sensing, and human–computer interaction."
 url                      : https://zhuangchang.duckdns.org   # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : # the site is served at the domain root, so no subpath
-repository               : "academicpages/academicpages.github.io"
+repository               : "zcha621/zhuangchang"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -25,7 +25,7 @@ author:
   avatar           : "zhuang.png"
   name             : "Zhuang Chang"
   pronouns         : # example: "she/her"  
-  bio              : "Agentic AI; Mixed Reality Agent; Biosensing; HCI"
+  bio              : "Human–computer interaction · Mixed reality · Empathic agents"
   location         : "New Zealand"
   employer         : "University of Auckland"
   uri              : # URL

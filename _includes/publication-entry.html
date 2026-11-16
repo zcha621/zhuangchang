@@ -1,0 +1,15 @@
+<article class="publication-entry">
+  <p class="publication-type">{% if post.category == 'manuscripts' %}Journal article{% else %}Conference / workshop paper{% endif %}{% if post.featured %}<span class="publication-featured">Featured research</span>{% endif %}</p>
+  <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+  <p class="publication-authors">{{ post.authors }}</p>
+  <p class="publication-venue"><em>{{ post.venue }}</em> · {{ post.date | date: '%Y' }}</p>
+  <div class="publication-summary">{{ post.excerpt | markdownify }}</div>
+  <div class="publication-links">
+    <a href="{{ post.url | relative_url }}">Overview</a>
+    {% if post.paperurl %}<a href="{{ post.paperurl | relative_url }}">{% if post.paperurl contains '.pdf' %}Paper (PDF){% else %}Publisher{% endif %}</a>{% endif %}
+    {% if post.doi %}<a href="https://doi.org/{{ post.doi }}">DOI</a>{% endif %}
+    {% if post.slidesurl %}<a href="{{ post.slidesurl | relative_url }}">Slides (PDF)</a>{% endif %}
+    {% if post.bibtexurl %}<a href="{{ post.bibtexurl | relative_url }}" download>BibTeX</a>{% endif %}
+  </div>
+  {% if post.citation %}<details class="publication-citation"><summary>Citation<span class="visually-hidden"> for {{ post.title }}</span></summary><p>{{ post.citation }}</p></details>{% endif %}
+</article>
