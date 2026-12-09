@@ -34,9 +34,9 @@ redirect_from:
 
 ## Project experience
 
-{% assign cv_projects = site.projects | where: 'cv_project', true | sort: 'start_date' | reverse %}
+{% assign cv_projects = site.projects | where: 'cv_project', true | concat: cv.projects | sort: 'start_date' | reverse %}
 {% for post in cv_projects %}
-### [{{ post.title }}]({{ post.url | relative_url }})
+### {% if post.url %}[{{ post.title }}]({{ post.url | relative_url }}){% else %}{{ post.title }}{% endif %}
 
 **{{ post.period }}**
 

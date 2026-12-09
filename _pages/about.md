@@ -37,6 +37,6 @@ I am a **Research Fellow at the Auckland Bioengineering Institute, University of
 
 My PhD research at the Auckland Bioengineering Institute (May 2021 to March 2026) focused on **EMiRAs: Empathic Mixed Reality Agents**. [Read my doctoral thesis](https://hdl.handle.net/2292/75028).
 
-My current work includes refining [Tōku Hoa]({{ '/project/TokuHoa' | relative_url }}), a personalised agent for mental health, and providing technical support for a longitudinal study. My projects also span [gynaecological procedural stress management]({{ '/project/GynaecologyStressManagement' | relative_url }}), [mixed reality surgery guidance]({{ '/project/MRSurgeryGuidance' | relative_url }}), and [virtual characters for traumatic brain injury rehabilitation]({{ '/project/TBI_LLM' | relative_url }}).
+My current work includes refining [Tōku Hoa]({{ '/project/TokuHoa' | relative_url }}), a personalised agent for mental health, and providing technical support for a longitudinal study. My projects also span [gynaecological procedural stress management]({{ '/project/GynaecologyStressManagement' | relative_url }}) and [virtual characters for traumatic brain injury rehabilitation]({{ '/project/TBI_LLM' | relative_url }}).
 
 I bring experience in research, software development, and leading a seven-person R&D team. See my [curriculum vitae]({{ '/cv/' | relative_url }}) for education, experience, and technical skills.

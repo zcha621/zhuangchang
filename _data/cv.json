@@ -115,5 +115,14 @@
         "Miro"
       ]
     }
+  ],
+  "projects": [
+    {
+      "title": "MR Surgery Planning and Guidance System",
+      "start_date": "2025-01-01",
+      "period": "January 2025 – June 2025",
+      "cv_summary": "Developed a mixed reality system for tracking a simplified breast model.",
+      "funding": "Auckland Bioengineering Institute Research Development Fund (RDF)"
+    }
   ]
 }
