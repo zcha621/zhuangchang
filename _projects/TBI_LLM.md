@@ -3,7 +3,19 @@ title: "LLM-based Conversational Virtual Agents in VR for Traumatic Brain Injury
 collection: projects
 permalink: /project/TBI_LLM
 excerpt: 'A LLM-based conversational AI agent deployed in a virtual reality café environment to support rehabilitation for individuals with traumatic brain injury.'
+cv_project: true
+start_date: "2024-07-01"
+period: "July 2024 – February 2025"
+cv_summary: "Technical manager for Empathic Virtual Characters for Therapy: designed the technical solution, tracked progress, and developed conversational virtual characters for traumatic brain injury therapy."
+funding: "New Zealand 2022 Endeavour Fund — Smart Ideas"
 ---
+
+**Empathic Virtual Characters for Therapy · July 2024 – February 2025**
+
+I worked as a technical manager, designing the technical solution, tracking development progress, and developing conversational virtual characters for traumatic brain injury therapy.
+
+**Funding:** New Zealand 2022 Endeavour Fund — Smart Ideas.
+
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/7Tw_j2t83zg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 

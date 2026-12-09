@@ -5,105 +5,57 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+  - /cv-json/
+  - /resume-json
 ---
 
-{% include base_path %}
+{% assign cv = site.data.cv %}
+<p class="page-intro">{{ cv.basics.summary }}</p>
 
-Education
-======
-* Ph.D. in Bioengineering, University of Auckland, New Zealand, 2026 (expected)
-* M.S. in Engineering, Northwestern Polytechnical University, China, 2018
-* B.S. in Engineering, Northwestern Polytechnical University, China, 2015
+## Education
 
-Work experience
-======
-* 2024.07 - 2025.02: Research Assistant
-  * Auckland Bioengineering Institute, University of Auckland
-  * Responsibilities: Research project management and software development
+{% for education in cv.education %}
+### {{ education.area }}
 
+**{{ education.institution }}** · {{ education.startDate }} – {{ education.endDate }}
 
+{{ education.summary }}{% if education.url %} [Read doctoral thesis]({{ education.url }}).{% endif %}
+{% endfor %}
 
-* 2019.10 - 2021.07: Technical Manager
-  * Cyber Reality Innovation Centre (Startup Company)
-  * Responsibilities: Managing a seven-person R&D team
+## Employment and research experience
 
+{% for work in cv.work %}
+### {{ work.position }}
 
-* 2018.05 - 2019.07: Software Development Assistant
-  * Southwest China Research Institute of Electronic Equipment
-  * Responsibilities: Assisting software engineers with development
+**{{ work.company }}** · {{ work.startDate }} – {{ work.endDate }}
 
-* 2017.10 - 2018.01: Intern
-  * University of South Australia
-  * Responsibilities: Developing a collaborative VR system for sharing biosignals
+{{ work.summary }}
+{% endfor %}
 
-* 2017.07 - 2017.09: Intern
-  * Envision Energy
-  * Responsibilities: Developing a VR-based system for interactive wind turbine product visualization
+## Project experience
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
+{% assign cv_projects = site.projects | where: 'cv_project', true | sort: 'start_date' | reverse %}
+{% for post in cv_projects %}
+### [{{ post.title }}]({{ post.url | relative_url }})
 
-Project experience
-======
-<ul>{% for post in site.projects reversed %}
-    {% include archive-single-cv.html  %}
-  {% endfor %}</ul>
+**{{ post.period }}**
 
+{{ post.cv_summary }}
+{% if post.funding %}
+*Funding: {{ post.funding }}.*
+{% endif %}
+{% endfor %}
 
-<!-- * 2024.07 - 2025.02: Using LLM-based virtual agents for traumatic brain injury rehabilitation
-  * Project description: 
-  * 
-  * [YouTube link](https://youtu.be/7Tw_j2t83zg)
+## Publications
 
-* 2019.10 - 2021.07: XR-based Digital Twin System
-  * Auckland Bioengineering Institute, University of Auckland
-  * Project description: Using LLM-based virtual agents for traumatic brain injury rehabilitation -->
+{% assign publications = site.publications | sort: 'date' | reverse %}
+<ul>{% for post in publications %}
+  {% include archive-single-cv.html %}
+{% endfor %}</ul>
 
+## Skills
 
-Skills
-======
-* HCI Design
-  * AR/VR/MR interaction design
-  * User study design
-* Software development
-  * Unity3D/C#
-  * C++
-  * Python
-  * R
-* IDE Tools
-  * VScode
-  * Visual Studio
-  * Android Studio
-* Design Tools
-  * Adobe Illustrator, Photoshop, Premiere
-  * Figma, Miro
+{% for skill in cv.skills %}
+**{{ skill.name }}:** {{ skill.keywords | join: ', ' }}.
 
-
-
-
-<!-- * Office Tools
-  * Microsoft Word, Powerpoint, Excel, Onenote
-  * Google Docs, Slides, Sheets
-  * Latex -->
-
-
-
-<!-- Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams -->
+{% endfor %}

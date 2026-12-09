@@ -5,8 +5,15 @@ permalink: /projects/
 author_profile: true
 ---
 
-{% include base_path %}
+<p class="page-intro">Research and development in agentic AI, mixed reality, biosensing, and healthcare applications.</p>
 
-{% for post in site.projects reversed %}
+<h2>Research and development experience</h2>
+{% assign cv_projects = site.projects | where: 'cv_project', true | sort: 'start_date' | reverse %}
+{% for post in cv_projects %}
   {% include archive-single.html %}
+{% endfor %}
+
+<h2>Further research projects</h2>
+{% for post in site.projects reversed %}
+  {% unless post.cv_project %}{% include archive-single.html %}{% endunless %}
 {% endfor %}

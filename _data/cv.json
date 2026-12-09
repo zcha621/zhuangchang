@@ -1,152 +1,119 @@
 {
   "basics": {
-    "name": "Your Sidebar Name",
-    "email": "none@example.org",
-    "phone": "",
-    "website": "https://academicpages.github.io",
-    "summary": "Currently employed at Red Brick University. Short biography for the left-hand sidebar",
-    "location": {
-      "address": "",
-      "postalCode": "",
-      "city": "Earth",
-      "countryCode": "US",
-      "region": ""
-    },
-    "profiles": [
-      {
-        "network": "Google Scholar",
-        "username": "",
-        "url": "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
-      },
-      {
-        "network": "ORCID",
-        "username": "",
-        "url": "http://orcid.org/yourorcidurl"
-      },
-      {
-        "network": "GitHub",
-        "username": "academicpages",
-        "url": "https://github.com/academicpages"
-      }
-    ]
+    "name": "Zhuang Chang",
+    "label": "Research Fellow",
+    "email": "zhuang.chang@auckland.ac.nz",
+    "summary": "Research Fellow at the Auckland Bioengineering Institute, University of Auckland. Research interests: agentic AI, mixed reality agents, and biosensing."
   },
-  "work": [],
   "education": [
     {
-      "institution": "GitHub University",
-      "area": "Ph.D in Version Control Theory",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2018",
-      "gpa": null,
-      "courses": []
+      "area": "PhD research in Bioengineering",
+      "institution": "Auckland Bioengineering Institute, University of Auckland, New Zealand",
+      "startDate": "May 2021",
+      "endDate": "March 2026",
+      "summary": "PhD project: EMiRAs-Empathic Mixed Reality Agents.",
+      "url": "https://hdl.handle.net/2292/75028"
     },
     {
-      "institution": "GitHub University",
-      "area": "M.S. in Jekyll",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2014",
-      "gpa": null,
-      "courses": []
+      "area": "M.Eng in Aeronautical and Astronautical Manufacturing Engineering",
+      "institution": "Northwestern Polytechnical University, China",
+      "startDate": "September 2015",
+      "endDate": "April 2018",
+      "summary": "Thesis: AR Guidance for Manual Assembly with Visual Occlusion."
     },
     {
-      "institution": "GitHub University",
-      "area": "B.S. in GitHub",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2012",
-      "gpa": null,
-      "courses": []
+      "area": "B.Eng in Aircraft Manufacturing Engineering",
+      "institution": "Northwestern Polytechnical University, China",
+      "startDate": "September 2011",
+      "endDate": "July 2015",
+      "summary": "Dissertation: 93% (First Class); Excellent Dissertation."
     }
   ],
-  "skills": [],
-  "languages": [],
-  "interests": [],
-  "references": [],
-  "publications": [
+  "work": [
     {
-      "name": "Paper Title Number 1",
-      "publisher": "Journal 1",
-      "releaseDate": "2009-10-01",
-      "website": "http://academicpages.github.io/files/paper1.pdf",
-      "summary": "This paper is about the number 1. The number 2 is left for future work."
+      "position": "Research Fellow",
+      "company": "Auckland Bioengineering Institute, University of Auckland",
+      "startDate": "August 2026",
+      "endDate": "Present",
+      "summary": "Research in agentic AI, mixed reality agents, and biosensing."
     },
     {
-      "name": "Paper Title Number 2",
-      "publisher": "Journal 1",
-      "releaseDate": "2010-10-01",
-      "website": "http://academicpages.github.io/files/paper2.pdf",
-      "summary": "This paper is about the number 2. The number 3 is left for future work."
+      "position": "Research Assistant",
+      "company": "Auckland Bioengineering Institute, University of Auckland",
+      "startDate": "May 2026",
+      "endDate": "August 2026",
+      "summary": "Mixed reality agents for gynaecological procedural stress management."
     },
     {
-      "name": "Paper Title Number 3",
-      "publisher": "Journal 1",
-      "releaseDate": "2015-10-01",
-      "website": "http://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about the number 3. The number 4 is left for future work."
+      "position": "Research Assistant",
+      "company": "Auckland Bioengineering Institute, University of Auckland",
+      "startDate": "July 2024",
+      "endDate": "June 2025",
+      "summary": "Mixed reality technologies for precision and safety in surgery planning and guidance; virtual characters for traumatic brain injury rehabilitation training."
     },
     {
-      "name": "Paper Title Number 4",
-      "publisher": "GitHub Journal of Bugs",
-      "releaseDate": "2024-02-17",
-      "website": "http://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about fixing template issue #693."
+      "position": "Technical Manager",
+      "company": "Cyber Reality Innovation Centre (startup company)",
+      "startDate": "October 2019",
+      "endDate": "May 2021",
+      "summary": "Managed a seven-person research and development team."
+    },
+    {
+      "position": "Software Engineering Assistant",
+      "company": "Southwest China Research Institute of Electronic Equipment",
+      "startDate": "May 2018",
+      "endDate": "August 2019",
+      "summary": "Worked on a high-performance computing project."
+    },
+    {
+      "position": "Short-term Visiting Student",
+      "company": "University of South Australia",
+      "startDate": "October 2017",
+      "endDate": "January 2018",
+      "summary": "Research on sharing biosignals in collaborative virtual environments."
+    },
+    {
+      "position": "Intern",
+      "company": "Envision Energy",
+      "startDate": "July 2017",
+      "endDate": "September 2017",
+      "summary": "Developed a VR system for interactive wind turbine product visualisation."
     }
   ],
-  "presentations": [
+  "skills": [
     {
-      "name": "Talk 1 on Relevant Topic in Your Field",
-      "event": "UC San Francisco, Department of Testing",
-      "date": "2012-03-01",
-      "location": "San Francisco, CA, USA",
-      "description": ""
+      "name": "HCI design",
+      "keywords": [
+        "AR/VR/MR interaction design",
+        "User study design"
+      ]
     },
     {
-      "name": "Tutorial 1 on Relevant Topic in Your Field",
-      "event": "UC-Berkeley Institute for Testing Science",
-      "date": "2013-03-01",
-      "location": "Berkeley, CA, USA",
-      "description": ""
+      "name": "Software development",
+      "keywords": [
+        "Unity3D / C#",
+        "C++",
+        "Python",
+        "R"
+      ]
     },
     {
-      "name": "Talk 2 on Relevant Topic in Your Field",
-      "event": "London School of Testing",
-      "date": "2014-02-01",
-      "location": "London, UK",
-      "description": ""
+      "name": "Development tools",
+      "keywords": [
+        "Visual Studio Code",
+        "Visual Studio",
+        "Android Studio"
+      ]
     },
     {
-      "name": "Conference Proceeding talk 3 on Relevant Topic in Your Field",
-      "event": "Testing Institute of America 2014 Annual Conference",
-      "date": "2014-03-01",
-      "location": "Los Angeles, CA, USA",
-      "description": ""
-    }
-  ],
-  "teaching": [
-    {
-      "course": "Teaching experience 1",
-      "institution": "University 1, Department",
-      "date": "2014-01-01",
-      "role": "Undergraduate course",
-      "description": ""
-    },
-    {
-      "course": "Teaching experience 2",
-      "institution": "University 1, Department",
-      "date": "2015-01-01",
-      "role": "Workshop",
-      "description": ""
-    }
-  ],
-  "portfolio": [
-    {
-      "name": "Portfolio item number 1",
-      "category": "portfolio",
-      "date": "",
-      "url": "",
-      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+      "name": "Design tools",
+      "keywords": [
+        "Adobe Illustrator",
+        "Photoshop",
+        "Premiere",
+        "Figma",
+        "Miro"
+      ]
     }
   ]
 }
