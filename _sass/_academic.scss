@@ -74,6 +74,20 @@ h1, h2, h3 { color: var(--academic-heading); }
 .archive__item { padding-bottom: 1.4rem; border-bottom: 1px solid var(--global-border-color); }
 .archive__item-title { font-size: 1.2rem; line-height: 1.5; }
 .page__content iframe { max-width: 100%; }
+.tokuhoa-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 11rem));
+  justify-content: center;
+  gap: 1rem 1.5rem;
+  padding: 1.5rem 1rem 1rem;
+  margin: 0 0 1.6rem;
+  background: var(--academic-surface);
+  border-radius: .6rem;
+
+  a { cursor: zoom-in; }
+  img { display: block; margin: 0; border-radius: 10% / 5%; box-shadow: 0 0 0 2px #26333f, 0 4px 12px rgba(0,0,0,.12); }
+  figcaption { grid-column: 1 / -1; margin: 0; text-align: center; line-height: 1.5; color: var(--global-text-color-light); }
+}
 .page__footer footer { max-width: 1160px; padding: 1.6rem 32px; }
 .page__footer { font-size: .8rem; border-top: 1px solid var(--global-border-color); }
 .skip-link { position: fixed; top: -100px; left: 1rem; z-index: 100; padding: .6rem 1rem; background: var(--global-bg-color); }

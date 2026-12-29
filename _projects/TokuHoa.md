@@ -12,6 +12,16 @@ funding: "New Zealand 2021 MBIE Catalyst Strategic — Soul Machines: Applicatio
 
 **August 2026 – Present**
 
+<figure class="tokuhoa-gallery">
+  <a class="image-popup" href="{{ '/images/tokuhoa/android-virtual-agent.webp' | relative_url }}">
+    <img src="{{ '/images/tokuhoa/android-virtual-agent.webp' | relative_url }}" width="1080" height="2340" alt="Sam, the virtual companion, on the Tōku Hoa conversation screen" fetchpriority="high">
+  </a>
+  <a class="image-popup" href="{{ '/images/tokuhoa/track-preview.png' | relative_url }}">
+    <img src="{{ '/images/tokuhoa/track-preview.png' | relative_url }}" width="1080" height="2340" alt="A weekly mood chart and a sample summary of a conversation about giving a class talk">
+  </a>
+  <figcaption>Sam, Tōku Hoa’s virtual companion, and a fictional week of mood check-ins.</figcaption>
+</figure>
+
 In the [2024/25 New Zealand Health Survey](https://www.health.govt.nz/publications/annual-update-of-key-results-202425-new-zealand-health-survey), 22.9% of people aged 15–24 reported high or very high psychological distress in the previous four weeks. For young men who live far from a counsellor, a video call can save a long trip. Opening up to an unfamiliar face on screen can still be difficult.
 
 We worked with young men and clinicians to design Tōku Hoa (“my friend” in te reo Māori), an Android app for tracking mood and personal goals. In some versions, users can talk or type to Sam, a virtual companion who remembers earlier conversations and checks in on their progress. We’re exploring whether seeing Sam alongside a counsellor during a video call makes it easier for young men to talk about how they’re feeling.
